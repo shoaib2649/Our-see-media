@@ -1,5 +1,6 @@
 // Replace with your Google Apps Script web app URL
-const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbx4fxrM-jvzaaJYtpnprmPpd0OtiLqvek_2CKsA24r-scNPMnhtqfFtVoIZJqhPCCLp_A/exec';
+// const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbz-LRWsxzCNJg8zpf_NPDRbKQxyGApMis1cMvoR2I61KY3dCXor3I1Yooyu5NOe0vJSMw/exec';
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyV2xiAHH76gZ_Y1Wy0pGcIh6ki4qbBC-4HePG39K2wy2cOs3E08Op_6DDeJ_HTB_8vTg/exec';
 
 document.getElementById('contactForm').addEventListener('submit', async function(e) {
     e.preventDefault();
@@ -61,41 +62,38 @@ document.getElementById('contactForm').addEventListener('submit', async function
         email: emailInput.value.trim(),
         company: this.querySelector('[name="company"]').value.trim(),
         service: serviceInput.value,
-        message: messageInput.value.trim()
+        message: messageInput.value.trim(),
+        date: new Date().toLocaleString(),
+        ip: '' // IP tracking requires server-side, leave empty or remove from sheet
     };
     
     try {
-        const response = await fetch(SCRIPT_URL, {
+        const response = await fetch(SCRIPT_URL + '?nocors=' + Date.now(), {
             method: 'POST',
             headers: {
                 'Content-Type': 'application/json'
             },
-            body: JSON.stringify(formData)
+            body: JSON.stringify(formData),
+            mode: 'no-cors'
         });
 
-        const result = await response.json();
+        // With no-cors mode, we can't read the response, but if it didn't throw, assume success
+        console.log('Response received, status:', response.status);
 
-        console.log('Response received:', result);
+        // Since we can't read the response with no-cors, assume success if no error
+        this.style.display = 'none';
+        document.getElementById('successMessage').style.display = 'block';
 
-        if (result.result === "success") {
+        // Reset form
+        this.reset();
 
-            this.style.display = 'none';
-            document.getElementById('successMessage').style.display = 'block';
-
-            // Reset form
-            this.reset();
-
-            // Hide success message and show form again after 5 seconds
-            setTimeout(() => {
-                document.getElementById('successMessage').style.display = 'none';
-                this.style.display = 'block';
-                submitBtn.disabled = false;
-                submitBtn.textContent = originalText;
-            }, 5000);
-
-        } else {
-            throw new Error("Submission failed");
-        }
+        // Hide success message and show form again after 5 seconds
+        setTimeout(() => {
+            document.getElementById('successMessage').style.display = 'none';
+            this.style.display = 'block';
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+        }, 5000);
 
     } catch (error) {
 
