@@ -1,0 +1,253 @@
+/* ============================================
+    ATOMIK GROWTH - PAGE SPECIFIC STYLES
+    Only add styles here that are unique to this page
+    Reusable styles are in global.css
+    ============================================ */
+
+/* Breadcrumb Styles */
+.acquire-breadcrumb {
+    text-decoration: none !important;
+    color: #D4AF37 !important;
+    text-decoration-line: none !important;
+    border-bottom: none !important;
+}
+
+.acquire-breadcrumb:hover {
+    text-decoration: none !important;
+    border-bottom: none !important;
+}
+
+/* Ensure the parent anchor tag also has no underline and golden color */
+.heading-container a {
+    text-decoration: none !important;
+    color: #D4AF37 !important;
+}
+
+.heading-container a:hover {
+    text-decoration: none !important;
+    color: #D4AF37 !important;
+}
+
+/* ===== TESTIMONIALS SECTION ===== */
+.container{
+    max-width: 1400px !important;
+}
+
+.testimonials-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 60px;
+    justify-content: start;
+}
+
+.testimonial-card {
+    background: #1a1a1a;
+    border-radius: 24px;
+    padding: 20px 24px;
+    transition: all 0.3s ease;
+    width: auto;
+    min-width: auto;
+    display: inline-block;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.quote-icon {
+    font-size: 2.5rem;
+    color: #D4AF37;
+    font-family: 'SF Pro Display', sans-serif;
+    font-weight: 700;
+    margin-bottom: 16px;
+    opacity: 0.7;
+}
+
+.testimonial-text {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #ccc;
+    margin-bottom: 20px;
+    font-family: 'SF Pro Text', sans-serif;
+}
+
+.profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-image {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #D4AF37, #f0c966);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #0b0b0b;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-name {
+    font-size: 0.95rem;
+    color: #fff;
+    margin-bottom: 2px;
+    font-family: 'SF Pro Text', sans-serif;
+    font-weight: 500;
+}
+
+.profile-title {
+    font-size: 0.8rem;
+    color: #888;
+    font-family: 'SF Pro Text', sans-serif;
+}
+
+/* ===== LARGE TEXT CARD ===== */
+.large-text-card {
+    background: linear-gradient(135deg, #1a1a1a 0%, #252525 100%);
+    border-radius: 16px;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    min-height: 400px;
+}
+
+.large-text-card .quote-text {
+    font-family: 'SF Pro Display', sans-serif;
+    font-size: clamp(28px, 4vw, 42px);
+    font-weight: 700;
+    font-style: normal;
+    color: #fff;
+    line-height: 1.4;
+    margin-bottom: 30px;
+}
+
+.large-text-card .author-name {
+    font-size: 1.1rem;
+    color: #D4AF37;
+    font-family: 'SF Pro Text', sans-serif;
+}
+
+/* ===== SMALL TESTIMONIALS COLUMN ===== */
+.small-testimonials-column {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.small-testimonial-card {
+    background: #1a1a1a;
+    border-radius: 16px;
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+.small-testimonial-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+.small-quote {
+    font-size: 1rem;
+    color: #ccc;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    font-family: 'SF Pro Text', sans-serif;
+}
+
+.small-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.small-author-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.small-author-info h5 {
+    font-size: 0.9rem;
+    color: #fff;
+    margin-bottom: 2px;
+    font-family: 'SF Pro Text', sans-serif;
+}
+
+.small-author-info span {
+    font-size: 0.8rem;
+    color: #888;
+}
+
+/* ===== CTA SECTION ===== */
+.cta {
+    text-align: center;
+    padding: 80px 0;
+    background: linear-gradient(135deg, #1a1a1a 0%, #0b0b0b 100%);
+}
+
+.cta-title {
+    font-family: 'SF Pro Display', sans-serif;
+    font-size: clamp(36px, 5vw, 56px);
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 20px;
+}
+
+.cta-subtitle {
+    font-size: 1.1rem;
+    color: #888;
+    margin-bottom: 40px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+    .testimonials-container {
+        grid-template-columns: auto auto;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .testimonials-container {
+        grid-template-columns: auto;
+        gap: 16px;
+        justify-content: center;
+    }
+
+    .testimonial-card {
+        padding: 20px 24px;
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .cta {
+        padding: 60px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .testimonials-container {
+        gap: 16px;
+    }
+
+    .testimonial-card {
+        padding: 18px 20px;
+        width: 100%;
+        max-width: 320px;
+    }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "atomikgrowth-website",
+  "version": "1.0.0",
+  "description": "AtomikGrowth website",
+  "scripts": {
+    "serve": "npx serve . -p 3000",
+    "serve:password": "npx serve . -p 3000 -u admin:password123",
+    "serve:public": "npx serve . -p 3000 & npx localtunnel --port 3000",
+    "serve:public:password": "npx serve . -p 3000 -u admin:password123 & npx localtunnel --port 3000",
+    "dev": "npx serve . -p 3000"
+  },
+  "keywords": [
+    "website",
+    "local-server"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1",
+    "localtunnel": "^2.0.2"
+  },
+  "main": "fallingStars.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/UsmanwebfLow/atomikgrowth-website.git"
+  },
+  "bugs": {
+    "url": "https://github.com/UsmanwebfLow/atomikgrowth-website/issues"
+  },
+  "homepage": "https://github.com/UsmanwebfLow/atomikgrowth-website#readme"
+}

@@ -1,0 +1,541 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- Clarity Code -->
+  <script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "vuqtpt6cec");
+  </script>
+
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-6LTLB4GHKC"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-6LTLB4GHKC');
+  </script>
+
+  <!-- Meta Pixel Code -->
+  <script>
+  !function(f,b,e,v,n,t,s)
+  {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+  n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+  if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+  n.queue=[];t=b.createElement(e);t.async=!0;
+  t.src=v;s=b.getElementsByTagName(e)[0];
+  s.parentNode.insertBefore(t,s)}(window, document,'script',
+  'https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init', '1387462853395233');
+  fbq('track', 'PageView');
+  </script>
+  <noscript><img height="1" width="1" style="display:none"
+  src="https://www.facebook.com/tr?id=1387462853395233&ev=PageView&noscript=1"
+  /></noscript>
+
+  <link rel="icon" href="favicon.png" type="image/png">
+  <title>Podcasting - Our See Media</title>
+
+  <!-- Bootstrap 5 -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Cormorant Garamond -->
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- DM Sans -->
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Custom CSS -->
+
+ 
+  <link rel="stylesheet" href="css/podcast.css" />
+
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/cursor.css">
+
+  <script async src="//www.instagram.com/embed.js"></script>
+</head>
+
+<body>
+  <!-- ================= NAVBAR ================= -->
+
+
+<div id="cursorGlow"></div>
+
+  <div class="nav-wrapper">
+    <div class=" d-flex align-items-center justify-content-between">
+      <a href="index.html" class="brand text-white">
+        <img src="https://i.postimg.cc/vZK7fBQv/PNG-White.png" alt="Our See Media" />
+      </a>
+
+      <!-- Desktop Navigation -->
+      <div class="navbar-glass d-none d-lg-flex align-items-center">
+        <a class="nav-link" href="index.html">Home</a>
+
+        <div class="nav-dropdown">
+          <a class="nav-link nav-dropdown-toggle active" href="#">
+            Services
+          </a>
+          <div class="nav-dropdown-menu">
+            <a class="nav-dropdown-item active" href="podcasting.html">Podcasting</a>
+            <a class="nav-dropdown-item" href="launch-videos.html">Launch Videos</a>
+            <a class="nav-dropdown-item" href="end-to-end-production.html">End-to-End Production</a>
+          </div>
+        </div>
+
+        <a class="nav-link" href="case-study.html">Case Studies</a>
+        <a class="nav-link" href="blog.html">Blog</a>
+        <a class="nav-link" href="contact.html">Contact</a>
+        <a href="https://calendly.com/rccodex27/new-meeting" class="btn btn-gold ms-3" target="_blank"
+          rel="noopener noreferrer">BOOK A CALL</a>
+      </div>
+
+      <!-- Theme Toggle (right) -->
+      <button class="theme-toggle" aria-label="Toggle theme">
+        <i class="fas fa-moon"></i>
+        <i class="fas fa-sun"></i>
+      </button>
+
+
+      <button class="hamburger d-lg-none" id="hamburger" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-header">
+      <div class="mobile-brand">
+        <img src="https://i.postimg.cc/vZK7fBQv/PNG-White.png" alt="Our See Media" />
+      </div>
+      <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+        <span>×</span>
+      </button>
+    </div>
+    <div class="mobile-menu-content">
+      <a class="mobile-nav-link" href="index.html">Home</a>
+
+      <div class="mobile-dropdown active">
+        <a class="mobile-nav-link mobile-dropdown-toggle" href="#">
+          Services
+          <span class="dropdown-arrow">→</span>
+        </a>
+        <div class="mobile-dropdown-content">
+          <a class="mobile-dropdown-item active" href="podcasting.html">Podcasting</a>
+          <a class="mobile-dropdown-item" href="launch-videos.html">Launch Videos</a>
+          <a class="mobile-dropdown-item" href="end-to-end-production.html">End-to-End Production</a>
+        </div>
+      </div>
+
+      <a class="mobile-nav-link" href="case-study.html">Case Studies</a>
+      <a class="mobile-nav-link" href="blog.html">Blog</a>
+      <a class="mobile-nav-link" href="contact.html">Contact</a>
+    </div>
+    <div class="mobile-menu-footer">
+      <a href="https://calendly.com/rccodex27/new-meeting" class="btn btn-gold mobile-cta" target="_blank"
+        rel="noopener noreferrer">BOOK A CALL</a>
+    </div>
+  </div>
+
+  <!-- ================= PODCASTING HERO ================= -->
+  <section class="podcast-hero">
+    <canvas id="podcast-particles" data-hero-particles data-particle-size="1.5" data-speed="0.15" data-density="0.4"
+      data-connection-distance="90" data-connection-opacity="0.07"></canvas>
+    <div class="container">
+      <h1 class="podcast-hero-title animate-fade-up">Podcasting</h1>
+      <p class="podcast-hero-subtitle animate-fade-up-delay">
+        A great guest deserves great distribution. End-to-end production built to match the standard of your
+        conversation.
+      </p>
+
+      <!-- Platform Icons -->
+      <div class="platform-icons animate-stagger">
+        <a href="#" data-url="https://www.youtube.com/@MindChange" target="_blank" rel="noopener noreferrer"
+          class="platform-icon float-animation" style="--delay: 0.1s" title="Spotify">
+          <img src="asset/images/Mind.webp" alt="Spotify" />
+        </a>
+        <a href="#" data-url="https://www.youtube.com/@GraceandGlowup" target="_blank" rel="noopener noreferrer"
+          class="platform-icon float-animation" style="--delay: 0.2s" title="Apple Podcasts">
+          <img src="asset/images/Grace.webp" alt="Apple Podcasts" />
+        </a>
+        <a href="#" data-url="https://www.instagram.com/systematicdentals/?hl=en" target="_blank"
+          rel="noopener noreferrer" class="platform-icon float-animation" style="--delay: 0.3s" title="Google Podcasts">
+          <img src="asset/images/Systematicdentals.webp" alt="Google Podcasts" />
+        </a>
+        <a href="#" data-url="https://www.youtube.com/@TheSymbioticShift" target="_blank" rel="noopener noreferrer"
+          class="platform-icon float-animation" style="--delay: 0.4s" title="Amazon Music">
+          <img src="asset/images/Symbiotic.webp" alt="Amazon Music" />
+        </a>
+        <a href="#" data-url="https://www.youtube.com/@dirtytalk" target="_blank" rel="noopener noreferrer"
+          class="platform-icon float-animation youtube-icon" style="--delay: 0.5s" title="YouTube">
+          <img src="asset/images/dirtytalk.webp" alt="YouTube" />
+        </a>
+        <a href="#" data-url="https://www.linkedin.com/company/vrtu-media/about/" target="_blank"
+          rel="noopener noreferrer" class="platform-icon float-animation" style="--delay: 0.6s" title="Podcast Index">
+          <img src="asset/images/VRTU.webp" alt="Podcast Index" />
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= THE STANDARD SECTION ================= -->
+  <section class="standard-section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title-lg">The Standard</h2>
+      </div>
+
+      <!-- Video Grid -->
+      <div class="video-grid">
+
+        <!-- Row 1: Single Large Video -->
+        <div class="video-row single">
+          <div class="video-card large">
+            <div class="video-thumbnail">
+              <div class="video-responsive">
+                <iframe src="https://www.youtube.com/embed/P3flQp43Hv8"
+                  title="Why Governments Ignore Public Health | Health, Freedom &amp; Policy | The Symbiotic Shift | Brian Walker"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+            </div>
+            <!-- Stats tight below video -->
+            <div class="video-meta">
+              <div class="video-stats-row">
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-eye"></i>
+                  <span class="stat-text">50k+ Views</span>
+                </span>
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-user"></i>
+                  <span class="stat-text">102k+ Subscribers</span>
+                </span>
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-microphone"></i>
+                  <span class="stat-text">Brian Walker</span>
+                </span>
+              </div>
+              <p class="video-desc">
+                Brian Walker talking about food systems, pharmaceuticals, &amp; chronic disease. This episode reveals
+                where policy actively harms people — a blunt look at how regulation, fear, and misinformation create
+                suffering instead of solutions.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 2: Two Videos -->
+        <div class="video-row double">
+          <div class="video-card small">
+            <div class="video-thumbnail">
+              <div class="video-responsive">
+                <iframe src="https://www.youtube.com/embed/-MYN0fILkoM"
+                  title="UAE Probation Period Rules Explained | Labour Law, Notice Period &amp; Employee Rights"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+            </div>
+            <div class="video-meta">
+              <div class="video-stats-row">
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-eye"></i>
+                  <span class="stat-text">28k+ Views</span>
+                </span>
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-user"></i>
+                  <span class="stat-text">1300+ Subscribers</span>
+                </span>
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-microphone"></i>
+                  <span class="stat-text">UAE Probation Host</span>
+                </span>
+              </div>
+              <p class="video-desc">
+                UAE labour law explained clearly — probation rules, notice periods, and employee rights every
+                professional needs to know.
+              </p>
+            </div>
+          </div>
+
+          <div class="video-card small">
+            <div class="video-thumbnail">
+              <div class="video-responsive">
+                <iframe src="https://www.youtube.com/embed/KgQWoUf85OE"
+                  title="The Man Behind Attitude Mag &amp; Rolling Stone UK - Darren Styles OBE | Under The Sheets"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+            </div>
+            <div class="video-meta">
+              <div class="video-stats-row">
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-eye"></i>
+                  <span class="stat-text">10M+ Views Overall</span>
+                </span>
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-user"></i>
+                  <span class="stat-text"> Dirty Talks Host </span>
+                </span>
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-microphone"></i>
+                  <span class="stat-text">Darren Styles OBE</span>
+                </span>
+              </div>
+              <p class="video-desc">
+                The man behind Attitude Magazine and Rolling Stone UK shares the untold story of building iconic media
+                brands from the ground up.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Row 3: Two Videos -->
+        <div class="video-row double">
+          <div class="video-card small">
+            <div class="video-thumbnail">
+              <div class="video-responsive">
+                <iframe src="https://www.youtube.com/embed/1WDhNPFtbyE"
+                  title="Grace &amp; Glow Up The Heart, The Vision, and The Journey Ahead -Season 1 Finale with Ivy Kashero"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+            </div>
+            <div class="video-meta">
+              <div class="video-stats-row">
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-eye"></i>
+                  <span class="stat-text">12k+ Views</span>
+                </span>
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-microphone"></i>
+                  <span class="stat-text">Ivy Kashero</span>
+                </span>
+              </div>
+              <p class="video-desc">
+                A heartfelt Season 1 finale — Ivy Kashero reflects on the heart, the vision, and the journey that shaped
+                Grace &amp; Glow Up.
+              </p>
+            </div>
+          </div>
+
+          <div class="video-card small">
+            <div class="video-thumbnail">
+              <div class="video-responsive">
+                <iframe src="https://www.youtube.com/embed/XHVio006dQc"
+                  title="Tony Sage - Resource Sector Titan &amp; Sporting Visionary" frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+              </div>
+            </div>
+            <div class="video-meta">
+              <div class="video-stats-row">
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-eye"></i>
+                  <span class="stat-text">31k+ Views</span>
+                </span>
+                <span class="stat-item">
+                  <i class="stat-icon fa-solid fa-microphone"></i>
+                  <span class="stat-text">Tony Sage</span>
+                </span>
+              </div>
+              <p class="video-desc">
+                Tony Sage — resource sector titan and sporting visionary — breaks down wealth, ambition, and the mindset
+                behind building empires.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div><!-- /.video-grid -->
+    </div>
+  </section>
+
+  <!-- ================= WHAT WE OFFER SECTION ================= -->
+  <section class="py-lg-5 py-3">
+    <div class="container">
+      <div class="text-center mb-5">
+        <p class="small-title mb-2">COMPLETE SERVICE</p>
+        <h2 class="main-title">What We Offer</h2>
+      </div>
+
+      <div class="row align-items-center gy-5">
+        <!-- LEFT CONTENT -->
+        <div class="col-lg-6">
+          <div class="offer-item active" data-index="0">
+            <span>01</span>
+            <div class="content-wrapper">
+              <h5 class="mb-2">Guest Research & Bookings</h5>
+              <p class="mb-0">We identify, research, and secure high-value guests aligned with your audience and
+                business goals. So
+                every episode delivers real authority and reach.</p>
+            </div>
+          </div>
+
+          <div class="offer-item" data-index="1">
+            <span>02</span>
+            <div class="content-wrapper">
+              <h5 class="mb-2">Post Production</h5>
+              <p class="mb-0">Editing, Sound Designing, Visuals polishing. we turn raw conversations into studio-grade
+                episodes that
+                reflect your personal brand.</p>
+            </div>
+          </div>
+
+          <div class="offer-item" data-index="2">
+            <span>03</span>
+            <div class="content-wrapper">
+              <h5 class="mb-2">Distribution</h5>
+              <p class="mb-0">Optimize and distribute your episodes across all major platforms, ensuring maximum
+                visibility,
+                discoverability, and long-term growth for your podcast.</p>
+            </div>
+          </div>
+
+          <div class="offer-item" data-index="3">
+            <span>04</span>
+            <div class="content-wrapper">
+              <h5 class="mb-2">Episode Packaging</h5>
+              <p class="mb-0">We craft compelling titles, thumbnails, descriptions, and short-form assets designed to
+                capture attention
+                and drive consistent engagement.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- RIGHT IMAGE + DOTS -->
+        <div class="col-lg-6 text-center position-relative">
+          <div class="offer-image mx-auto mb-4">
+            <img id="offerImage" src="https://i.postimg.cc/fLsZQFWt/Guest-Research-and-booking.png"
+              alt="Guest Research" />
+          </div>
+
+          <div class="offer-dots d-flex justify-content-center gap-3">
+            <button class="active" data-index="0">1</button>
+            <button data-index="1">2</button>
+            <button data-index="2">3</button>
+            <button data-index="3">4</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SCALE YOUR PODCAST CTA ================= -->
+  <section class="scale-cta-section">
+    <div class="container text-center">
+      <h2 class="scale-title">
+        Scale <span class="italic">Your Podcast</span>
+      </h2>
+      <p class="scale-subtitle">
+        Join founder's most influential podcasts. Let's discuss how we can grow
+        your show.
+      </p>
+      <a href="https://calendly.com/usman-vibe/30min" class="btn btn-dark-cta">BOOK A CALL</a>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <!-- Top Section -->
+      <div class="footer-top">
+        <!-- Left - Brand & Info -->
+        <div class="footer-brand">
+          <div class="brand-logo">
+            <div class="brand text-white">
+              <img src="https://i.postimg.cc/vZK7fBQv/PNG-White.png" alt="Our See Media" />
+            </div>
+          </div>
+          <p class="brand-tagline">Tech Media & Distribution.</p>
+          <p class="brand-location">Gurgaon, India</p>
+          <a href="tel:+919053170142" class="brand-phone">+91 9053170142</a>
+        </div>
+
+        <!-- Services Column -->
+        <div class="footer-column">
+          <h4 class="column-title">SERVICES</h4>
+          <ul class="footer-links">
+            <li><a href="podcasting.html">Podcasting</a></li>
+            <li><a href="launch-videos.html">Launch Videos</a></li>
+            <li><a href="end-to-end-production.html">End-to-End Production</a></li>
+          </ul>
+        </div>
+
+        <!-- Company Column -->
+        <div class="footer-column">
+          <h4 class="column-title">PAGES</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="case-study.html">Case Studies</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Connect Column -->
+        <div class="footer-column">
+          <h4 class="column-title">CONNECT</h4>
+          <ul class="footer-links">
+            <li><a href="https://www.linkedin.com/company/our-see-media" target="_blank"
+                rel="noopener noreferrer">LinkedIn</a></li>
+            <li><a href="https://www.instagram.com/ourseemedia?igsh=MW9vbWEzdTB3OHZkZA==" target="_blank"
+                rel="noopener noreferrer">Instagram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Divider -->
+      <div class="footer-divider"></div>
+
+      <!-- Bottom Section -->
+      <div class="footer-bottom">
+        <p class="copyright">@2026 OUR SEE MEDIA. All Rights Reserved</p>
+        <div class="footer-legal">
+          <a href="privacy-policy.html">Privacy Policy</a>
+          <span class="separator">•</span>
+          <a href="terms-of-service.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/Script.js" defer></script>
+  <script src="js/hero-particles.js" defer></script>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/919053170142?text=Hi%20there!%20I%20would%20like%20to%20know%20more%20about%20your%20services." 
+     class="whatsapp-button" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="Chat on WhatsApp"
+     title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script src="js/cursor.js"></script>
+
+</body>
+
+</html>

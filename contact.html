@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Clarity Code -->
+    <script type="text/javascript">
+      (function(c,l,a,r,i,t,y){
+          c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+          t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+          y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+      })(window, document, "clarity", "script", "vuqtpt6cec");
+    </script>
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-6LTLB4GHKC"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-6LTLB4GHKC');
+    </script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    !function(f,b,e,v,n,t,s)
+    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+    n.queue=[];t=b.createElement(e);t.async=!0;
+    t.src=v;s=b.getElementsByTagName(e)[0];
+    s.parentNode.insertBefore(t,s)}(window, document,'script',
+    'https://connect.facebook.net/en_US/fbevents.js');
+    fbq('init', '1387462853395233');
+    fbq('track', 'PageView');
+    </script>
+    <noscript><img height="1" width="1" style="display:none"
+    src="https://www.facebook.com/tr?id=1387462853395233&ev=PageView&noscript=1"
+    /></noscript>
+
+    <link rel="icon" href="favicon.png" type="image/png">
+    <title>Our See Media</title>
+
+    <!-- Bootstrap 5 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css" />
+
+    <!-- GSAP -->
+    <script src="https://unpkg.com/gsap@3/dist/gsap.min.js"></script>
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/contact.css" />
+    <link rel="stylesheet" href="css/global.css">
+    <link rel="stylesheet" href="css/cursor.css">
+
+</head>
+
+<body>
+
+ 
+<div id="cursorGlow"></div>
+
+    <!-- ================= NAVBAR ================= -->
+    <div class="nav-wrapper">
+        <div class=" d-flex align-items-center justify-content-between">
+            <a href="index.html" class="brand text-white">
+                <img src="https://i.postimg.cc/vZK7fBQv/PNG-White.png" alt="Our See Media" />
+            </a>
+
+            <!-- Desktop Navigation -->
+            <div class="navbar-glass d-none d-lg-flex align-items-center">
+                <a class="nav-link" href="index.html">Home</a>
+
+                <div class="nav-dropdown">
+                    <a class="nav-link nav-dropdown-toggle" href="#">
+                        Services
+                    </a>
+                    <div class="nav-dropdown-menu">
+                        <a class="nav-dropdown-item" href="podcasting.html">Podcasting</a>
+                        <a class="nav-dropdown-item" href="launch-videos.html">Launch Videos</a>
+                        <a class="nav-dropdown-item" href="end-to-end-production.html">End-to-End Production</a>
+                    </div>
+                </div>
+
+                <a class="nav-link" href="case-study.html">Case Studies</a>
+                <a class="nav-link" href="blog.html">Blog</a>
+                <a class="nav-link active" href="contact.html">Contact</a>
+                <a href="https://calendly.com/rccodex27/new-meeting" class="btn btn-gold ms-3" target="_blank"
+                    rel="noopener noreferrer">BOOK A CALL</a>
+            </div>
+
+            <!-- Theme Toggle (right) -->
+            <button class="theme-toggle" aria-label="Toggle theme">
+              <i class="fas fa-moon"></i>
+              <i class="fas fa-sun"></i>
+            </button>
+
+
+            <!-- Mobile Hamburger -->
+            <button class="hamburger d-lg-none" id="hamburger" aria-label="Toggle menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-header">
+            <div class="mobile-brand">
+                <img src="https://i.postimg.cc/vZK7fBQv/PNG-White.png" alt="Our See Media" />
+            </div>
+            <button class="mobile-close" id="mobileClose" aria-label="Close menu">
+                <span>×</span>
+            </button>
+        </div>
+        <div class="mobile-menu-content">
+            <a class="mobile-nav-link" href="index.html">Home</a>
+
+            <div class="mobile-dropdown">
+                <a class="mobile-nav-link mobile-dropdown-toggle" href="#">
+                    Services
+                    <span class="dropdown-arrow">→</span>
+                </a>
+                <div class="mobile-dropdown-content">
+                    <a class="mobile-dropdown-item" href="podcasting.html">Podcasting</a>
+                    <a class="mobile-dropdown-item" href="launch-videos.html">Launch Videos</a>
+                    <a class="mobile-dropdown-item" href="end-to-end-production.html">End-to-End Production</a>
+                </div>
+            </div>
+
+            <a class="mobile-nav-link" href="case-study.html">Case Studies</a>
+            <a class="mobile-nav-link" href="blog.html">Blog</a>
+            <a class="mobile-nav-link active" href="contact.html">Contact</a>
+        </div>
+        <div class="mobile-menu-footer">
+            <a href="https://calendly.com/rccodex27/new-meeting" class="btn btn-gold mobile-cta" target="_blank"
+                rel="noopener noreferrer">BOOK A CALL</a>
+        </div>
+    </div>
+
+    <!-- ================= HERO ================= -->
+    <section class="contact-section">
+        <div class="contact-container">
+            <!-- Header -->
+            <div class="text-center pt-lg-5 pt-3">
+                <div class="section-label animate-slide-down">GET IN TOUCH</div>
+                <h1 class="main-title animate-scale-in">
+                    At The Frontier Of <span class="highlight">Saas Founders</span>
+                </h1>
+                <p class="subtitle animate-fade-in">We are the team for Saas Founders & Venture capital funds.
+                </p>
+            </div>
+
+            <!-- Main Content -->
+            <section class="form-globe-section">
+                <div class="contact-container">
+                    <div class="row">
+                        <!-- Globe Section -->
+                        <div class="col-lg-6">
+                            <div class="globe-section animate-globe">
+                                <div class="globe-wrapper">
+                                    <canvas id="globe-3d"></canvas>
+                                    <canvas id="globe-2d-overlay"></canvas>
+                                    <div id="globe-popup-overlay">
+                                        <div class="globe-popup"></div>
+                                    </div>
+                                </div>
+
+                                <div class="city-labels">
+                                    <div class="city-label animate-city" style="--delay: 0.1s">
+                                        <span class="city-dot"></span>
+                                        <span>San Francisco</span>
+                                    </div>
+                                    <div class="city-label animate-city" style="--delay: 0.2s">
+                                        <span class="city-dot"></span>
+                                        <span>New York</span>
+                                    </div>
+                                    <div class="city-label animate-city" style="--delay: 0.3s">
+                                        <span class="city-dot"></span>
+                                        <span>London</span>
+                                    </div>
+                                    <div class="city-label animate-city" style="--delay: 0.4s">
+                                        <span class="city-dot"></span>
+                                        <span>Hong Kong</span>
+                                    </div>
+                                    <div class="city-label animate-city" style="--delay: 0.5s">
+                                        <span class="city-dot"></span>
+                                        <span>Tokyo</span>
+                                    </div>
+                                </div>
+
+                                <div class="client-base-label animate-fade-in-delay">Our client base</div>
+                            </div>
+                        </div>
+
+                        <!-- Form Section -->
+                        <div class="col-lg-6">
+                            <div class="form-section animate-form">
+                                <h2 class="form-title">Send us a message</h2>
+
+                                <form id="contactForm">
+                                    <table width="100%" cellpadding="10" cellspacing="0" border="0">
+                                        <tr>
+                                            <td width="100%">
+                                                <label class="form-label">Name <span class="required">*</span></label>
+                                                <input type="text" class="form-control" name="name"
+                                                    placeholder="Your name" required>
+                                                <div class="error-msg" id="nameError">Name is required</div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td width="100%">
+                                                <label class="form-label">Email <span class="required">*</span></label>
+                                                <input type="email" class="form-control" name="email"
+                                                    placeholder="your@email.com" required>
+                                                <div class="error-msg" id="emailError">Please enter a valid email</div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td width="100%">
+                                                <label class="form-label">Company</label>
+                                                <input type="text" class="form-control" name="company"
+                                                    placeholder="Your company name">
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td width="100%">
+                                                <label class="form-label">Service Interest <span
+                                                        class="required">*</span></label>
+                                                <select class="form-select" name="service" required>
+                                                    <option value="">Select a service</option>
+                                                    <option value="podcasting">Podcasting</option>
+                                                    <option value="launch-videos">Launch Videos</option>
+                                                    <option value="end-to-end-production">End-to-End Production</option>
+                                                    <option value="other">Other</option>
+                                                </select>
+                                                <div class="error-msg" id="serviceError">Please select a service</div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td width="100%">
+                                                <label class="form-label">Message <span
+                                                        class="required">*</span></label>
+                                                <textarea class="form-control" name="message"
+                                                    placeholder="Tell us about your project..." required></textarea>
+                                                <div class="error-msg" id="messageError">Message is required</div>
+                                            </td>
+                                        </tr>
+                                        <tr>
+                                            <td width="100%">
+                                                <button type="submit" class="submit-btn animate-btn">Send
+                                                    Message</button>
+                                            </td>
+                                        </tr>
+                                    </table>
+                                </form>
+
+                                <!-- Success Message -->
+                                <div id="successMessage" class="success-message" style="display: none;">
+                                    <div class="success-icon">✓</div>
+                                    <h3>Message Sent!</h3>
+                                    <p>Thank you for your message. We'll get back to you soon.</p>
+                                </div>
+
+                                <div class="schedule-link">
+                                    Prefer to schedule a call? <a href=" https://calendly.com/rccodex27/new-meeting
+">Book a time here</a>
+                                </div>
+
+                                <div class="social-links">
+                                    <a href="https://www.linkedin.com/company/our-see-media" class="social-link"
+                                        aria-label="linkedin">
+                                        <i class="fab fa-linkedin"></i>
+                                    </a>
+                                    <a href="https://www.instagram.com/ourseemedia?igsh=MW9vbWEzdTB3OHZkZA=="
+                                        class="social-link" aria-label="Instagram">
+                                        <i class="fab fa-instagram"></i>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </section>
+
+
+
+    <!-- ================= FOOTER ================= -->
+    <footer class="footer">
+        <div class="container">
+            <!-- Top Section -->
+            <div class="footer-top">
+                <!-- Left - Brand & Info -->
+                <div class="footer-brand">
+                    <div class="brand-logo">
+                        <div class="brand text-white">
+                            <img src="https://i.postimg.cc/vZK7fBQv/PNG-White.png" alt="Our See Media" />
+                        </div>
+                    </div>
+                    <p class="brand-tagline">Tech Media & Distribution.</p>
+                    <p class="brand-location">Gurgaon, India</p>
+                    <a href="tel:+919053170142" class="brand-phone">+91 9053170142</a>
+                </div>
+
+                <!-- Services Column -->
+                <div class="footer-column">
+                    <h4 class="column-title">SERVICES</h4>
+                    <ul class="footer-links">
+                        <li><a href="podcasting.html">Podcasting</a></li>
+                        <li><a href="launch-videos.html">Launch Videos</a></li>
+                        <li><a href="end-to-end-production.html">End-to-End Production</a></li>
+                    </ul>
+                </div>
+
+                <!-- Company Column -->
+                <div class="footer-column">
+                    <h4 class="column-title">PAGES</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="index.html#services">Services</a></li>
+
+                        <li><a href="case-study.html">Case Studies</a></li>
+                        <li><a href="blog.html">Blog</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <!-- Connect Column -->
+                <div class="footer-column">
+                    <h4 class="column-title">CONNECT</h4>
+                    <ul class="footer-links">
+                        <li><a href="https://www.linkedin.com/company/our-see-media" target="_blank"
+                                rel="noopener noreferrer">LinkedIn</a></li>
+                        <li><a href="https://www.instagram.com/ourseemedia?igsh=MW9vbWEzdTB3OHZkZA==" target="_blank"
+                                rel="noopener noreferrer">Instagram</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="footer-divider"></div>
+
+            <!-- Bottom Section -->
+            <div class="footer-bottom">
+                <p class="copyright">@2026 OUR SEE MEDIA. All Rights Reserved</p>
+                <div class="footer-legal">
+                    <a href="privacy-policy.html">Privacy Policy</a>
+                    <span class="separator">•</span>
+                    <a href="terms-of-service.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Shaders -->
+    <script type="x-shader/x-fragment" id="fragment-shader-map">
+        uniform sampler2D u_map_tex;
+        varying float vOpacity;
+        varying vec2 vUv;
+        void main() {
+            vec3 color = vec3(0.831, 0.706, 0.431); // Golden color #d4b46e in RGB
+            color -= .1 * length(gl_PointCoord.xy - vec2(.5));
+            float dot = 1. - smoothstep(.38, .4, length(gl_PointCoord.xy - vec2(.5)));
+            if (dot < 0.5) discard;
+            gl_FragColor = vec4(color, dot * vOpacity);
+        }
+    </script>
+
+    <script type="x-shader/x-vertex" id="vertex-shader-map">
+        uniform sampler2D u_map_tex;
+        uniform float u_dot_size;
+        uniform float u_time_since_click;
+        uniform vec3 u_pointer;
+        #define PI 3.14159265359
+        varying float vOpacity;
+        varying vec2 vUv;
+        void main() {
+            vUv = uv;
+            // mask with world map
+            float visibility = step(.2, texture2D(u_map_tex, uv).r);
+            gl_PointSize = visibility * u_dot_size;
+            // make back dots semi-transparent
+            vec4 mvPosition = modelViewMatrix * vec4(position, 1.0);
+            vOpacity = (1. / length(mvPosition.xyz) - .7);
+            vOpacity = clamp(vOpacity, .03, 1.);
+            // add ripple
+            float t = u_time_since_click - .1;
+            t = max(0., t);
+            float max_amp = .15;
+            float dist = 1. - .5 * length(position - u_pointer); // 0 .. 1
+            float damping = 1. / (1. + 20. * t); // 1 .. 0
+            float delta = max_amp * damping * sin(5. * t * (1. + 2. * dist) - PI);
+            delta *= 1. - smoothstep(.8, 1., dist);
+            vec3 pos = position;
+            pos *= (1. + delta);
+            gl_Position = projectionMatrix * modelViewMatrix * vec4(pos, 1.);
+        }
+    </script>
+
+
+    <script type="module">
+        import * as THREE from "https://cdn.skypack.dev/three@0.133.1/build/three.module";
+        import { OrbitControls } from "https://cdn.skypack.dev/three@0.133.1/examples/jsm/controls/OrbitControls";
+
+        const containerEl = document.querySelector(".globe-wrapper");
+        const canvas3D = containerEl.querySelector("#globe-3d");
+        const canvas2D = containerEl.querySelector("#globe-2d-overlay");
+        const popupEl = containerEl.querySelector(".globe-popup");
+
+        let renderer, scene, camera, rayCaster, controls, group;
+        let overlayCtx = canvas2D.getContext("2d");
+        let coordinates2D = [0, 0];
+        let pointerPos;
+        let clock, mouse, pointer, globe, globeMesh;
+        let popupVisible;
+        let earthTexture, mapMaterial;
+        let popupOpenTl, popupCloseTl;
+
+        let dragged = false;
+
+        // City coordinates (latitude, longitude)
+        const cities = [
+            { name: "London", lat: 51.5074, lng: -0.1278 },
+            { name: "Tokyo", lat: 35.6762, lng: 139.6503 },
+            { name: "New York", lat: 40.7128, lng: -74.0060 },
+            { name: "San Francisco", lat: 37.7749, lng: -122.4194 }
+        ];
+
+        let cityPointers = [];
+
+        initScene();
+        window.addEventListener("resize", updateSize);
+
+        function initScene() {
+            renderer = new THREE.WebGLRenderer({ canvas: canvas3D, alpha: true });
+            renderer.setPixelRatio(2);
+
+            scene = new THREE.Scene();
+            camera = new THREE.OrthographicCamera(-1.1, 1.1, 1.1, -1.1, 0, 3);
+            camera.position.z = 1.1;
+
+            rayCaster = new THREE.Raycaster();
+            rayCaster.far = 1.15;
+            mouse = new THREE.Vector2(-1, -1);
+            clock = new THREE.Clock();
+
+            createOrbitControls();
+
+            popupVisible = false;
+
+            new THREE.TextureLoader().load(
+                "https://ksenia-k.com/img/earth-map-colored.png",
+                (mapTex) => {
+                    earthTexture = mapTex;
+                    earthTexture.repeat.set(1, 1);
+                    createGlobe();
+                    createPointer();
+                    createCityPointers();
+                    createPopupTimelines();
+                    addCanvasEvents();
+                    updateSize();
+                    render();
+                });
+        }
+
+        function createOrbitControls() {
+            controls = new OrbitControls(camera, canvas3D);
+            controls.enablePan = false;
+            controls.enableZoom = false;
+            controls.enableDamping = true;
+            controls.minPolarAngle = .4 * Math.PI;
+            controls.maxPolarAngle = .4 * Math.PI;
+            controls.autoRotate = true;
+
+            let timestamp;
+            controls.addEventListener("start", () => {
+                timestamp = Date.now();
+            });
+            controls.addEventListener("end", () => {
+                dragged = (Date.now() - timestamp) > 600;
+            });
+        }
+
+        function createGlobe() {
+            const globeGeometry = new THREE.IcosahedronGeometry(1, 22);
+            mapMaterial = new THREE.ShaderMaterial({
+                vertexShader: document.getElementById("vertex-shader-map").textContent,
+                fragmentShader: document.getElementById("fragment-shader-map").textContent,
+                uniforms: {
+                    u_map_tex: { type: "t", value: earthTexture },
+                    u_dot_size: { type: "f", value: 0 },
+                    u_pointer: { type: "v3", value: new THREE.Vector3(.0, .0, 1.) },
+                    u_time_since_click: { value: 0 },
+                },
+                alphaTest: false,
+                transparent: true
+            });
+
+            globe = new THREE.Points(globeGeometry, mapMaterial);
+            scene.add(globe);
+
+            globeMesh = new THREE.Mesh(globeGeometry, new THREE.MeshBasicMaterial({
+                color: 0x0a0a0a,
+                transparent: true,
+                opacity: .05
+            }));
+            scene.add(globeMesh);
+        }
+
+        function createPointer() {
+            const geometry = new THREE.SphereGeometry(.04, 16, 16);
+            const material = new THREE.MeshBasicMaterial({
+                color: 0xd4b46e,
+                transparent: true,
+                opacity: 0
+            });
+            pointer = new THREE.Mesh(geometry, material);
+            scene.add(pointer);
+        }
+
+        function latLongToVector3(lat, lng, radius = 1) {
+            const phi = (90 - lat) * (Math.PI / 180);
+            const theta = (lng + 180) * (Math.PI / 180);
+
+            const x = -(radius * Math.sin(phi) * Math.cos(theta));
+            const z = (radius * Math.sin(phi) * Math.sin(theta));
+            const y = (radius * Math.cos(phi));
+
+            return new THREE.Vector3(x, y, z);
+        }
+
+        function createCityPointers() {
+            cities.forEach(city => {
+                const position = latLongToVector3(city.lat, city.lng, 1.0);
+
+                // Create pointer sphere with brighter golden color
+                const geometry = new THREE.SphereGeometry(.05, 16, 16);
+                const material = new THREE.MeshBasicMaterial({
+                    color: 0xffd700,
+                    transparent: false,
+                    opacity: 1
+                });
+                const cityPointer = new THREE.Mesh(geometry, material);
+                cityPointer.position.copy(position);
+                scene.add(cityPointer);
+
+                // Create text sprite for city name
+                const canvas = document.createElement('canvas');
+                const context = canvas.getContext('2d');
+                canvas.width = 256;
+                canvas.height = 64;
+
+                context.fillStyle = '#1a1a1a';
+                context.fillRect(0, 0, canvas.width, canvas.height);
+
+                context.font = 'Bold 28px Arial';
+                context.fillStyle = '#ffd700';
+                context.textAlign = 'center';
+                context.textBaseline = 'middle';
+                context.fillText(city.name, canvas.width / 2, canvas.height / 2);
+
+                const texture = new THREE.CanvasTexture(canvas);
+                const spriteMaterial = new THREE.SpriteMaterial({
+                    map: texture,
+                    transparent: true
+                });
+                const sprite = new THREE.Sprite(spriteMaterial);
+
+                const labelPosition = position.clone().multiplyScalar(1.15);
+                sprite.position.copy(labelPosition);
+                sprite.scale.set(0.5, 0.125, 1);
+                scene.add(sprite);
+
+                cityPointers.push({
+                    mesh: cityPointer,
+                    label: sprite,
+                    name: city.name,
+                    position: position
+                });
+            });
+        }
+
+        function updateOverlayGraphic() {
+            let activePointPosition = pointer.position.clone();
+            activePointPosition.applyMatrix4(globe.matrixWorld);
+            const activePointPositionProjected = activePointPosition.clone();
+            activePointPositionProjected.project(camera);
+            coordinates2D[0] = (activePointPositionProjected.x + 1) * containerEl.offsetWidth * .5;
+            coordinates2D[1] = (1 - activePointPositionProjected.y) * containerEl.offsetHeight * .5;
+
+            const matrixWorldInverse = controls.object.matrixWorldInverse;
+            activePointPosition.applyMatrix4(matrixWorldInverse);
+
+            if (activePointPosition.z > -1) {
+                if (popupVisible === false) {
+                    popupVisible = true;
+                    showPopupAnimation(false);
+                }
+
+                let popupX = coordinates2D[0];
+                popupX -= (activePointPositionProjected.x * containerEl.offsetWidth * .3);
+
+                let popupY = coordinates2D[1];
+                const upDown = (activePointPositionProjected.y > .6);
+                popupY += (upDown ? 20 : -20);
+
+                gsap.set(popupEl, {
+                    x: popupX,
+                    y: popupY,
+                    xPercent: -35,
+                    yPercent: upDown ? 0 : -100
+                });
+
+                popupY += (upDown ? -5 : 5);
+                const curveMidX = popupX + activePointPositionProjected.x * 100;
+                const curveMidY = popupY + (upDown ? -.5 : .1) * coordinates2D[1];
+
+                drawPopupConnector(coordinates2D[0], coordinates2D[1], curveMidX, curveMidY, popupX, popupY);
+
+            } else {
+                if (popupVisible) {
+                    popupOpenTl.pause(0);
+                    popupCloseTl.play(0);
+                }
+                popupVisible = false;
+            }
+        }
+
+        function addCanvasEvents() {
+            containerEl.addEventListener("mousemove", (e) => {
+                updateMousePosition(e.clientX, e.clientY);
+            });
+
+            containerEl.addEventListener("click", (e) => {
+                if (!dragged) {
+                    updateMousePosition(
+                        e.targetTouches ? e.targetTouches[0].pageX : e.clientX,
+                        e.targetTouches ? e.targetTouches[0].pageY : e.clientY,
+                    );
+
+                    const res = checkIntersects();
+                    if (res.length) {
+                        pointerPos = res[0].face.normal.clone();
+                        pointer.position.set(res[0].face.normal.x, res[0].face.normal.y, res[0].face.normal.z);
+                        mapMaterial.uniforms.u_pointer.value = res[0].face.normal;
+                        popupEl.innerHTML = cartesianToLatLong();
+                        showPopupAnimation(true);
+                        clock.start()
+                    }
+                }
+            });
+
+            function updateMousePosition(eX, eY) {
+                mouse.x = (eX - containerEl.offsetLeft) / containerEl.offsetWidth * 2 - 1;
+                mouse.y = -((eY - containerEl.offsetTop) / containerEl.offsetHeight) * 2 + 1;
+            }
+        }
+
+        function checkIntersects() {
+            rayCaster.setFromCamera(mouse, camera);
+            const intersects = rayCaster.intersectObject(globeMesh);
+            if (intersects.length) {
+                document.body.style.cursor = "pointer";
+            } else {
+                document.body.style.cursor = "auto";
+            }
+            return intersects;
+        }
+
+        function render() {
+            mapMaterial.uniforms.u_time_since_click.value = clock.getElapsedTime();
+            checkIntersects();
+            if (pointer) {
+                updateOverlayGraphic();
+            }
+            controls.update();
+            renderer.render(scene, camera);
+            requestAnimationFrame(render);
+        }
+
+        function updateSize() {
+            const minSide = .65 * Math.min(window.innerWidth, window.innerHeight);
+            containerEl.style.width = minSide + "px";
+            containerEl.style.height = minSide + "px";
+            renderer.setSize(minSide, minSide);
+            canvas2D.width = canvas2D.height = minSide;
+            mapMaterial.uniforms.u_dot_size.value = .04 * minSide;
+        }
+
+        function cartesianToLatLong() {
+            const pos = pointer.position;
+            const lat = 90 - Math.acos(pos.y) * 180 / Math.PI;
+            const lng = (270 + Math.atan2(pos.x, pos.z) * 180 / Math.PI) % 360 - 180;
+            return formatCoordinate(lat, 'N', 'S') + ",&nbsp;" + formatCoordinate(lng, 'E', 'W');
+        }
+
+        function formatCoordinate(coordinate, positiveDirection, negativeDirection) {
+            const direction = coordinate >= 0 ? positiveDirection : negativeDirection;
+            return `${Math.abs(coordinate).toFixed(4)}°&nbsp${direction}`;
+        }
+
+        function createPopupTimelines() {
+            popupOpenTl = gsap.timeline({
+                paused: true
+            })
+                .to(pointer.material, {
+                    duration: .2,
+                    opacity: 1,
+                }, 0)
+                .fromTo(canvas2D, {
+                    opacity: 0
+                }, {
+                    duration: .3,
+                    opacity: 1
+                }, .15)
+                .fromTo(popupEl, {
+                    opacity: 0,
+                    scale: .9,
+                    transformOrigin: "center bottom"
+                }, {
+                    duration: .1,
+                    opacity: 1,
+                    scale: 1,
+                }, .15 + .1);
+
+            popupCloseTl = gsap.timeline({
+                paused: true
+            })
+                .to(pointer.material, {
+                    duration: .3,
+                    opacity: .2,
+                }, 0)
+                .to(canvas2D, {
+                    duration: .3,
+                    opacity: 0
+                }, 0)
+                .to(popupEl, {
+                    duration: 0.3,
+                    opacity: 0,
+                    scale: 0.9,
+                    transformOrigin: "center bottom"
+                }, 0);
+        }
+
+        function showPopupAnimation(lifted) {
+            if (lifted) {
+                let positionLifted = pointer.position.clone();
+                positionLifted.multiplyScalar(1.3);
+                gsap.from(pointer.position, {
+                    duration: .25,
+                    x: positionLifted.x,
+                    y: positionLifted.y,
+                    z: positionLifted.z,
+                    ease: "power3.out"
+                });
+            }
+            popupCloseTl.pause(0);
+            popupOpenTl.play(0);
+        }
+
+        function drawPopupConnector(startX, startY, midX, midY, endX, endY) {
+            overlayCtx.strokeStyle = "#d4b46e";
+            overlayCtx.lineWidth = 2;
+            overlayCtx.lineCap = "round";
+            overlayCtx.clearRect(0, 0, containerEl.offsetWidth, containerEl.offsetHeight);
+            overlayCtx.beginPath();
+            overlayCtx.moveTo(startX, startY);
+            overlayCtx.quadraticCurveTo(midX, midY, endX, endY);
+            overlayCtx.stroke();
+        }
+    </script>
+
+    <!-- Bootstrap JS Bundle -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js" defer></script>
+  <script src="js/Script.js" defer></script>
+  <script src="js/form-script.js" defer></script>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/919053170142?text=Hi%20there!%20I%20would%20like%20to%20know%20more%20about%20your%20services." 
+     class="whatsapp-button" 
+     target="_blank" 
+     rel="noopener noreferrer" 
+     aria-label="Chat on WhatsApp"
+     title="Chat with us on WhatsApp">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+    <script src="js/cursor.js"></script>
+
+</body>
+
+</html>
